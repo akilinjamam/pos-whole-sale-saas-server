@@ -21,7 +21,7 @@ jobs:
           key: ${{ secrets.SSH_KEY }}
           port: 22
           source: "."
-          target: "/www/opwsl-s"
+          target: "/www/pos-whole-sale-saas-server"
 
       - name: Build and Deploy via Docker Compose SSH
         uses: appleboy/ssh-action@v1.0.3
@@ -30,7 +30,7 @@ jobs:
           username: ${{ secrets.USERNAME }}
           key: ${{ secrets.SSH_KEY }}
           script: |
-            cd /www/opwsl-s
+            cd /www/pos-whole-sale-saas-server
 
             echo "Pulling/rebuilding containers..."
             docker compose down

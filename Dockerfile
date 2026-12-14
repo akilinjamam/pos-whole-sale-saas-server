@@ -15,7 +15,7 @@ COPY . .
 RUN npm run build
 
 # Expose port 3005 to match your production .env PORT setting
-EXPOSE 3001
+EXPOSE 3005
 
 # Start the application
 CMD ["npm", "start"]
